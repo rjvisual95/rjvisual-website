@@ -1,0 +1,234 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RJ Visual | Sushil Choudhary</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0f0f0f;color:white;scroll-behavior:smooth;overflow-x:hidden;}
+
+/* Header */
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:rgba(0,0,0,0.9);position:fixed;width:100%;top:0;z-index:1000;box-shadow:0 5px 15px rgba(0,0,0,0.5);}
+header img{height:55px;border-radius:10px;}
+nav{display:flex;gap:25px;align-items:center;}
+nav a{color:white;text-decoration:none;font-weight:500;transition:0.3s;position:relative;}
+nav a:hover{color:#FFD700;}
+nav a::after{content:'';position:absolute;width:0%;height:2px;background:#FFD700;left:0;bottom:-5px;transition:0.3s;}
+nav a:hover::after{width:100%;}
+
+/* Social icons in header */
+.header-social{display:flex;gap:15px;margin-left:20px;}
+.header-social a img{width:25px;transition:0.3s;}
+.header-social a img:hover{transform:scale(1.2);}
+
+/* Hamburger */
+.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:30px;height:22px;cursor:pointer;}
+.menu-toggle span{display:block;height:3px;width:100%;background:#FFD700;border-radius:2px;transition:0.3s;}
+.menu-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.menu-toggle.open span:nth-child(2){opacity:0;}
+.menu-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(7px,-6px);}
+@media(max-width:900px){
+  nav{position:fixed;top:0;right:-100%;height:100vh;width:250px;background:rgba(0,0,0,0.95);flex-direction:column;align-items:center;justify-content:center;gap:40px;transition:0.4s;z-index:1001;}
+  nav.active{right:0;}
+  .menu-toggle{display:flex;}
+}
+
+/* Hero */
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;flex-direction:column;text-align:center;position:relative;overflow:hidden;
+background:url('https://i.postimg.cc/FRMV2x9S/IMG-20260222-WA0004.jpg') center/cover no-repeat;}
+.hero-content{position:relative;z-index:1;}
+.hero h1{font-size:70px;font-weight:900;color:#FFD700;text-shadow:0 0 15px rgba(255,215,0,0.7);}
+#typing{margin-top:15px;font-size:22px;color:white;font-weight:500;letter-spacing:1px;min-height:30px;}
+#cursor{display:inline-block;margin-left:2px;color:white;font-weight:700;}
+.btn{margin-top:30px;padding:16px 35px;background: linear-gradient(45deg,#FFD700,#FFC700);color:black;border:none;border-radius:35px;cursor:pointer;font-size:20px;font-weight:700;transition:0.4s;box-shadow:0 0 15px rgba(255,215,0,0.6);}
+.btn:hover{transform:scale(1.1);box-shadow:0 0 30px #FFD700,0 0 60px #FFC700;}
+
+/* Sections */
+section{padding:120px 8%;text-align:center;}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:40px;}
+.card{background: rgba(255,255,255,0.03);backdrop-filter: blur(12px);padding:30px;border-radius:20px;transition:0.4s;box-shadow:0 5px 25px rgba(0,0,0,0.5);}
+.card:hover{transform:translateY(-12px);background: rgba(255,255,255,0.06);border:1px solid #FFD700;box-shadow:0 10px 35px rgba(255,215,0,0.5);}
+.card h3{color:#FFD700;margin-bottom:15px;font-size:22px;}
+.card p{font-size:16px;line-height:1.6;opacity:0.85;}
+
+/* Owner */
+.owner{display:flex;flex-direction:column;align-items:center;margin-top:60px;}
+.owner img{width:240px;height:240px;border-radius:50%;object-fit:cover;margin-bottom:20px;border:5px solid #FFD700;box-shadow:0 0 20px rgba(255,215,0,0.6);}
+
+/* Work */
+#work{padding-top:60px;}
+#work h2{font-size:36px;margin-bottom:30px;}
+#workGallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+#workGallery img{width:100%;border-radius:15px;object-fit:cover;box-shadow:0 5px 20px rgba(0,0,0,0.5);}
+#uploadWork{max-width:500px;margin:40px auto;display:flex;flex-direction:column;gap:15px;}
+#uploadWork input[type="file"]{background:white;color:black;padding:12px;border-radius:8px;border:none;}
+
+/* Booking */
+form{max-width:550px;margin:auto;display:flex;flex-direction:column;gap:18px;}
+input, textarea{padding:14px;border-radius:12px;border:none;background:rgba(255,255,255,0.05);color:white;}
+input[type="file"]{background:white;color:black;}
+
+/* Rating */
+.rating{margin-top:60px;text-align:center;}
+.rating label{font-size:30px;color:rgba(255,215,0,0.5);cursor:pointer;transition:0.3s;}
+.rating input{display:none;}
+.rating label:hover,
+.rating label:hover ~ label,
+.rating input:checked ~ label{color:#FFD700;}
+
+/* Footer */
+footer{background:#111;padding:50px 8%;text-align:center;border-top:2px solid #FFD700;}
+.social a{margin:0 12px;display:inline-block;}
+.social img{width:40px;transition:0.3s;}
+.social img:hover{transform:scale(1.2);}
+</style>
+</head>
+<body>
+
+<header>
+<img src="https://i.postimg.cc/44H9cZBW/IMG-20260222-WA0000.jpg">
+<div class="header-social">
+<a href="https://instagram.com/rj_visual95" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"></a>
+<a href="https://facebook.com/share/1Gi6XzuGQW/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"></a>
+</div>
+<div class="menu-toggle" id="mobileMenu"><span></span><span></span><span></span></div>
+<nav id="navMenu">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#booking">Booking</a>
+<a href="#work">Work</a>
+</nav>
+</header>
+
+<!-- Hero Section with Image Background -->
+<div class="hero" id="home">
+  <div class="hero-content">
+    <h1>RJ Visual</h1>
+    <p id="typing"></p>
+    <a href="#booking"><button class="btn">Book Now</button></a>
+  </div>
+</div>
+
+<section id="services">
+<h2 style="font-size:40px;margin-bottom:20px;">Our Professional Services</h2>
+<div class="services">
+<div class="card"><h3>3D Cartoon Animation</h3><p>High-quality 3D character animation with cinematic motion, realistic lighting and smooth transitions. Perfect for birthday invites, storytelling videos, kids content & promotional animation.</p></div>
+<div class="card"><h3>Wedding Invitation Video</h3><p>Premium cinematic wedding invitation videos with romantic themes, royal effects, custom music and elegant typography to impress your guests before the big day.</p></div>
+<div class="card"><h3>Logo Animation</h3><p>Professional animated logo intros with smooth motion graphics, modern effects and high-resolution export suitable for YouTube, Instagram reels and business branding.</p></div>
+<div class="card"><h3>Photography & Editing</h3><p>Creative photography with professional color grading, retouching and cinematic editing to deliver stunning visuals for weddings, events and personal shoots.</p></div>
+<div class="card"><h3>Resume</h3><p>Professional resume design and animation to make your personal or business profile stand out creatively and professionally.</p></div>
+</div>
+</section>
+
+<section class="owner">
+<h2>Owner - Sushil Choudhary</h2>
+<img src="https://i.postimg.cc/wvmj1xgN/IMG-20260222-WA0002.jpg">
+<p>Professional Cinematic Editor & Animation Creator</p>
+</section>
+
+<section id="booking">
+<h2>Book Our Service</h2>
+<form action="https://formspree.io/f/xgolndnk" method="POST" enctype="multipart/form-data">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="tel" name="mobile" placeholder="Mobile Number" required>
+<textarea name="details" placeholder="Booking Details" required></textarea>
+<label>Upload Example Photo (Owner Only):</label>
+<input type="file" name="photo" accept="image/*">
+<button type="submit" class="btn">Submit Booking</button>
+</form>
+</section>
+
+<section id="work">
+<h2>Our Work</h2>
+<div id="workGallery"></div>
+<div id="uploadWork">
+<label>Upload Work Photo (Owner Only)</label>
+<input type="file" id="workPhoto" accept="image/*">
+<button class="btn" onclick="uploadWork()">Upload</button>
+</div>
+</section>
+
+<div class="rating">
+<h3>Rate Our Website</h3>
+<input type="radio" name="star" id="star5"><label for="star5">&#9733;</label>
+<input type="radio" name="star" id="star4"><label for="star4">&#9733;</label>
+<input type="radio" name="star" id="star3"><label for="star3">&#9733;</label>
+<input type="radio" name="star" id="star2"><label for="star2">&#9733;</label>
+<input type="radio" name="star" id="star1"><label for="star1">&#9733;</label>
+</div>
+
+<footer>
+<h3>Follow Us</h3>
+<div class="social">
+<a href="https://instagram.com/rj_visual95" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"></a>
+<a href="https://facebook.com/share/1Gi6XzuGQW/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"></a>
+</div>
+<p style="margin-top:25px;">© 2026 RJ Visual | All Rights Reserved</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('mobileMenu');
+const navMenu = document.getElementById('navMenu');
+
+// Menu toggle: open/close
+menuToggle.addEventListener('click',()=>{
+  navMenu.classList.toggle('active');
+  menuToggle.classList.toggle('open');
+});
+
+// Close menu when a nav link is clicked
+document.querySelectorAll('#navMenu a').forEach(link=>{
+  link.addEventListener('click',()=>{
+    if(navMenu.classList.contains('active')){
+      navMenu.classList.remove('active');
+      menuToggle.classList.remove('open');
+    }
+  });
+});
+
+// Typing effect
+const text = "Next Level Photography & 3D Animation Studio";
+let i = 0;
+function typeWriter(){
+  if(i < text.length){
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeWriter,80);
+  } else {
+    blinkCursor();
+  }
+}
+function blinkCursor(){
+  const typingEl = document.getElementById("typing");
+  typingEl.innerHTML += "<span id='cursor'>|</span>";
+  setInterval(()=>{
+    const cursor = document.getElementById("cursor");
+    if(cursor) cursor.style.visibility = (cursor.style.visibility==='hidden')?'visible':'hidden';
+  },500);
+}
+typeWriter();
+
+// Work photo upload (owner only)
+function uploadWork(){
+  const fileInput = document.getElementById('workPhoto');
+  if(fileInput.files && fileInput.files[0]){
+    const reader = new FileReader();
+    reader.onload = function(e){
+      const img = document.createElement('img');
+      img.src = e.target.result;
+      document.getElementById('workGallery').appendChild(img);
+    }
+    reader.readAsDataURL(fileInput.files[0]);
+    fileInput.value = '';
+  }
+}
+</script>
+</body>
+</html></pre>
+        </body>
+    </html>
